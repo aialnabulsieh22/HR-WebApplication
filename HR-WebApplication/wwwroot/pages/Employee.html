@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Staff Flow</title>
+    <link rel="stylesheet" href="../css/EmpStyle.css"
+
+</head>
+<body>
+    <div class="top-bar">
+        <button type="button" class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+    <div class="container">
+        <div class="form-section">
+            <h2>Employee Information</h2>
+            <form id="employeeForm">
+                <div class="input-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="name" required><br><br>
+
+                    <label>Email Address*</label>
+                    <input type="email" id="email" placeholder="example@mail.com" required><br><br>
+
+                    <label>Phone Number</label>
+                    <input type="text" id="phoneNumber" placeholder="07xxxxxxxx"><br><br>
+
+                    <label>Job Title</label>
+                    <input type="text" id="jobTitle" placeholder="e.g Manager"><br><br>
+
+
+                    <label>Department*</label>
+                    <input type="text" id="department" placeholder="e.g HR, IT, Sales"><br><br>
+
+                    <label>Hire Date</label>
+                    <input type="date" id="hireDate"><br><br>
+
+                    <label>Status</label>
+                    <select id="status">
+                        <option>Active</option>
+                        <option>Inactive</option>
+                    </select><br><br>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" class="btn btn-create" id="createBtn">Create Employee</button>
+                    <button type="button" class="btn btn-reset" id="resetBtn">Reset</button>
+                    <button type="button" class="btn btn-update" id="updateBtn" style="display:none;">Update Employee</button>
+                </div>
+            </form>
+
+
+            <div class="table-section">
+                <h2>Employees List</h2>
+                <div class="table-wrapper">
+                    <table id="employeeTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Job Title</th>
+                                <th>Department</th>
+                                <th>Status</th>
+                                <th>Created Date</th>
+                                <th>Actions </th>
+                            </tr>
+                        </thead>
+                        <tbody id="employeeTableBody"> </tbody>
+
+                    </table>
+                </div>
+            </div>
+            <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+            <script src="../js/Employeeform.js"></script>
+</body>
+</html>
+

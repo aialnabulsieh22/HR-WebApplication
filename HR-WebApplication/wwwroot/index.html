@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Staff Flow</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h2>Welcome</h2>
+            <h4>Enter your LogIn info !</h4>
+        </div>
+        <div class="Log-info">
+            <label>Email</label><br>
+            <input type="email" id="loginEmail" name="email" placeholder="you@example.com" class="input"><br>
+            <label>Password</label><br>
+            <input type="password" id="loginPassword" name="password" placeholder="Enter your password" class="input"><br>
+            <br>
+        </div>
+        <div>
+            <!--<label><input type="checkbox" id="remember"/>Remember Me</label><br><br>-->
+            <a href="#" class="forgot">Forgot Password?</a>
+            <button type="button" class="btn" id="loginBtn" onclick="handleLogin()">Log In</button><br>
+            <br>
+            <p class="signup">
+                Create New Account ?
+                <a href="#" onclick="openDialog()">SignUp</a>
+            </p>
+        </div>
+
+        <div class="dialog" id="signupDialog">
+            <div class="dialog-box">
+                <span class="close-btn" onclick="closeDialog()">&times;</span>
+                <h2>Create new Account</h2>
+                <h4>Enter your Sign Up info!</h4>
+                <label>Name</label><br>
+                <input type="text" id="signupName" name="name" class="input"><br>
+                <label>Email</label><br>
+                <input type="email" id="signupEmail" name="email" class="input"><br>
+                <label>Password</label><br>
+                <input type="password" id="signupPassword" name="password" class="input"><br>
+
+                <button type="button" class="btn" onclick="handleSignUp()">Sumbit</button>
+            </div>
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
